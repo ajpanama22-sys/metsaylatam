@@ -41,7 +41,7 @@ export default function Home() {
       <section id="inicio" className="relative min-h-screen flex items-center pt-20">
         <div className="absolute inset-0">
           <img
-            src="/images/hero.jpg"
+            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80"
             alt="Metsay Latam"
             className="w-full h-full object-cover"
           />
@@ -88,7 +88,7 @@ export default function Home() {
           </div>
           <div className="relative">
             <img
-              src="/images/factory.jpg"
+              src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1200&q=80"
               alt="Producción Metsay"
               className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
             />
@@ -143,7 +143,7 @@ export default function Home() {
           </div>
           <div className="mt-20">
             <img
-              src="/images/products.jpg"
+              src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1200&q=80"
               alt="Productos Metsay"
               className="rounded-2xl shadow-2xl w-full max-w-4xl mx-auto h-[480px] object-cover"
             />
