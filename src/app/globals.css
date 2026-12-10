@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0A1628;
+  --gold: #C9A227;
+  --gold-light: #E8C547;
+  --offwhite: #F8F9FA;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--navy);
+  background: var(--offwhite);
+}
+
+.btn-primary {
+  @apply bg-[#C9A227] text-[#0A1628] font-semibold px-6 py-3 rounded-lg hover:bg-[#E8C547] transition-all duration-300;
+}
+
+.section-title {
+  @apply text-4xl md:text-5xl font-bold text-[#0A1628] mb-6;
+}
