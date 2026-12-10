@@ -1,40 +1,5 @@
 @import "tailwindcss";
 
-:root {
-  --navy: #0A1628;
-  --gold: #C9A227;
-  --gold-light: #E8C547;
-  --offwhite: #F8F9FA;
-}
-
 body {
-  font-family: 'Inter', system-ui, sans-serif;
-  color: var(--navy);
-  background: var(--offwhite);
-}
-
-.btn-primary {
-  background-color: #C9A227;
-  color: #0A1628;
-  font-weight: 600;
-  padding: 0.75rem 1.5rem;
-  border-radius: 0.5rem;
-  transition: all 0.3s;
-}
-
-.btn-primary:hover {
-  background-color: #E8C547;
-}
-
-.section-title {
-  font-size: 2.25rem;
-  font-weight: 700;
-  color: #0A1628;
-  margin-bottom: 1.5rem;
-}
-
-@media (min-width: 768px) {
-  .section-title {
-    font-size: 3rem;
-  }
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
