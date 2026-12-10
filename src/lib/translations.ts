@@ -46,8 +46,12 @@ export const translations = {
     contact: {
       title: "Contacto",
       text: "¿Interesado en distribuir nuestros productos en su país? Contáctenos.",
-      email: "info@metsaylatam.com",
-      phone: "+1 (XXX) XXX-XXXX",
+      name: "Orlando de Vicente",
+      role: "Representante de Ventas",
+      region: "Centro, Sur América y el Caribe",
+      email: "odevicente@gmail.com",
+      phone: "+507 6780-0540",
+      website: "www.metsaylube.com",
       address: "Latinoamérica & Caribe",
       hours: "Lunes - Viernes: 09:00 - 18:00"
     },
@@ -100,8 +104,12 @@ export const translations = {
     contact: {
       title: "Contato",
       text: "Interessado em distribuir nossos produtos no seu país? Entre em contato.",
-      email: "info@metsaylatam.com",
-      phone: "+1 (XXX) XXX-XXXX",
+      name: "Orlando de Vicente",
+      role: "Representante de Vendas",
+      region: "Centro, Sul América e Caribe",
+      email: "odevicente@gmail.com",
+      phone: "+507 6780-0540",
+      website: "www.metsaylube.com",
       address: "América Latina & Caribe",
       hours: "Segunda - Sexta: 09:00 - 18:00"
     },
@@ -154,8 +162,12 @@ export const translations = {
     contact: {
       title: "Contact",
       text: "Interested in distributing our products in your country? Get in touch.",
-      email: "info@metsaylatam.com",
-      phone: "+1 (XXX) XXX-XXXX",
+      name: "Orlando de Vicente",
+      role: "Sales Representative",
+      region: "Central, South America and the Caribbean",
+      email: "odevicente@gmail.com",
+      phone: "+507 6780-0540",
+      website: "www.metsaylube.com",
       address: "Latin America & Caribbean",
       hours: "Monday - Friday: 09:00 - 18:00"
     },

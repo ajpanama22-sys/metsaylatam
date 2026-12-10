@@ -176,25 +176,38 @@ export default function Home() {
 
       {/* Contact */}
       <section id="contacto" className="py-32 bg-white">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <div className="text-[#4CAF50] text-sm font-semibold uppercase tracking-wider mb-4">Hablemos</div>
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">{t.contact.title}</h2>
-          <p className="text-xl text-gray-600 mb-16">{t.contact.text}</p>
-          <div className="grid md:grid-cols-3 gap-10 text-left">
-            <div className="p-6 rounded-2xl bg-gray-50">
-              <div className="text-[#4CAF50] font-semibold mb-2 text-sm uppercase tracking-wide">Email</div>
-              <a href={`mailto:${t.contact.email}`} className="text-gray-900 hover:text-[#4CAF50] transition-colors">{t.contact.email}</a>
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <div className="text-[#4CAF50] text-sm font-semibold uppercase tracking-wider mb-4">Hablemos</div>
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">{t.contact.title}</h2>
+            <p className="text-xl text-gray-600">{t.contact.text}</p>
+          </div>
+          
+          <div className="bg-gray-50 rounded-3xl p-10 md:p-14 border border-gray-100">
+            <div className="text-center mb-10">
+              <h3 className="text-3xl md:text-4xl font-bold text-gray-900">{t.contact.name}</h3>
+              <p className="text-lg text-[#4CAF50] font-semibold mt-2">{t.contact.role}</p>
+              <p className="text-gray-600 mt-1">{t.contact.region}</p>
             </div>
-            <div className="p-6 rounded-2xl bg-gray-50">
-              <div className="text-[#4CAF50] font-semibold mb-2 text-sm uppercase tracking-wide">Teléfono</div>
-              <div className="text-gray-900">{t.contact.phone}</div>
-            </div>
-            <div className="p-6 rounded-2xl bg-gray-50">
-              <div className="text-[#4CAF50] font-semibold mb-2 text-sm uppercase tracking-wide">Horario</div>
-              <div className="text-gray-900">{t.contact.hours}</div>
+            
+            <div className="grid md:grid-cols-3 gap-8">
+              <a href={`tel:${t.contact.phone}`} className="flex flex-col items-center p-6 bg-white rounded-2xl hover:shadow-lg transition-all duration-300 border border-gray-100">
+                <div className="w-12 h-12 bg-[#4CAF50]/10 rounded-full flex items-center justify-center mb-4 text-[#4CAF50] text-xl">📞</div>
+                <div className="text-sm text-gray-500 uppercase tracking-wide mb-1">Teléfono</div>
+                <div className="font-semibold text-gray-900">{t.contact.phone}</div>
+              </a>
+              <a href={`mailto:${t.contact.email}`} className="flex flex-col items-center p-6 bg-white rounded-2xl hover:shadow-lg transition-all duration-300 border border-gray-100">
+                <div className="w-12 h-12 bg-[#4CAF50]/10 rounded-full flex items-center justify-center mb-4 text-[#4CAF50] text-xl">✉️</div>
+                <div className="text-sm text-gray-500 uppercase tracking-wide mb-1">Email</div>
+                <div className="font-semibold text-gray-900 break-all">{t.contact.email}</div>
+              </a>
+              <a href="https://www.metsaylube.com" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-6 bg-white rounded-2xl hover:shadow-lg transition-all duration-300 border border-gray-100">
+                <div className="w-12 h-12 bg-[#4CAF50]/10 rounded-full flex items-center justify-center mb-4 text-[#4CAF50] text-xl">🌐</div>
+                <div className="text-sm text-gray-500 uppercase tracking-wide mb-1">Sitio Web</div>
+                <div className="font-semibold text-gray-900">{t.contact.website}</div>
+              </a>
             </div>
           </div>
-          <p className="mt-12 text-sm text-gray-500">{t.contact.address}</p>
         </div>
       </section>
 
